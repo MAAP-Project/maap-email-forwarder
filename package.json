@@ -1,0 +1,12 @@
+{
+  "name": "maap-email-forwarder",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "deploy": "cdk deploy --require-approval never --all",
+    "diff": "cdk diff --ci"
+  },
+  "devDependencies": {
+    "aws-cdk": "2.1149.0"
+  }
+}

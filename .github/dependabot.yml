@@ -21,3 +21,10 @@ updates:
           - "*"
     cooldown:
       default-days: 30
+
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 30
