@@ -16,5 +16,8 @@ cdk.out/
 .env.*.local
 .venv/
 
+# Node
+node_modules/
+
 .DS_Store
 *.egg-info/

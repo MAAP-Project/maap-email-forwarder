@@ -28,8 +28,17 @@ jobs:
         with:
           version: "latest"
 
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '22'
+          cache: 'npm'
+
       - name: Install dependencies
         run: uv sync --locked
+
+      - name: Install CDK CLI
+        run: npm ci
 
       - name: Run unit tests
         run: uv run pytest -q
@@ -41,4 +50,4 @@ jobs:
           aws-region: 'us-west-2' # This should not be changed
 
       - name: CDK Diff
-        run: uv run npx cdk diff --ci
+        run: uv run -- npm run diff
